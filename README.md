@@ -1,6 +1,39 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E171E,40:1B303B,70:2D4E42,100:497730&height=200&section=header&text=Ahmed%20Benidar&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Ing%C3%A9nierie%20logicielle%20%C2%B7%20Microservices%20%C2%B7%20Architecture%20distribu%C3%A9e&descAlignY=62&descSize=18&animation=fadeIn" width="100%" alt="Ahmed Benidar"/>
+  <svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 854 200" preserveAspectRatio="none" style="display:block;max-width:100%;height:auto">
+    <style>.text{font-size:60px;font-weight:700;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji"} .desc{font-size:18px;font-weight:500;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji"}</style>
+    <defs>
+              <linearGradient id="linear" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#0E171E"/><stop offset="40%" stop-color="#1B303B"/><stop offset="70%" stop-color="#2D4E42"/><stop offset="100%" stop-color="#497730"/>
+              </linearGradient>
+            </defs>
+    <path d="" fill="url(#linear)" opacity="0.4" >
+          <animate
+              attributeName="d"
+              dur="20s"
+              repeatCount="indefinite"
+              keyTimes="0;0.333;0.667;1"
+              calcmod="spline"
+              keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
+              begin="0s"
+              values="M0 0L 0 120Q 213.5 160 427 130T 854 155L 854 0 Z;M0 0L 0 145Q 213.5 160 427 140T 854 130L 854 0 Z;M0 0L 0 165Q 213.5 135 427 165T 854 130L 854 0 Z;M0 0L 0 120Q 213.5 160 427 130T 854 155L 854 0 Z">
+          </animate>
+        </path>
+<path d="" fill="url(#linear)" opacity="0.4" >
+          <animate
+            attributeName="d"
+            dur="20s"
+            repeatCount="indefinite"
+            keyTimes="0;0.333;0.667;1"
+            calcmod="spline"
+            keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
+            begin="-10s"
+            values="M0 0L 0 135Q 213.5 180 427 150T 854 160L 854 0 Z;M0 0L 0 150Q 213.5 120 427 120T 854 140L 854 0 Z;M0 0L 0 145Q 213.5 125 427 150T 854 165L 854 0 Z;M0 0L 0 135Q 213.5 180 427 150T 854 160L 854 0 Z">
+          </animate>
+        </path>
+    <text x="427" y="80" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="58" font-weight="700" fill="#ffffff">Ahmed Benidar</text>
+    <text x="427" y="126" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#ffffff">Ingénierie logicielle · Microservices · Architecture distribuée</text>
+  </svg>
+</div>
 
 <a href="https://github.com/Ahmedbenidar">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=497730&center=true&vCenter=true&width=650&lines=%F0%9F%92%BC+Architecture+Microservices+%26+Spring+Cloud;%F0%9F%94%97+APIs+REST%2C+GraphQL%2C+SOAP+%26+gRPC;%F0%9F%9A%80+Docker%2C+Kubernetes+%26+CI%2FCD+Jenkins;%F0%9F%A4%96+Syst%C3%A8mes+r%C3%A9silients+%26+observables;%F0%9F%A7%AA+IA+int%C3%A9gr%C3%A9e+%26+exp%C3%A9rience+multilingue" alt="Typing SVG" />
@@ -239,7 +272,7 @@ Projet de fin d'études — cycle complet (analyse, UML, développement, tests, 
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:497730,60:2D4E42,100:0E171E&height=120&section=footer&animation=fadeIn" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:497730,60:2D4E42,100:0E171E&height=120&section=footer" width="100%" alt="footer"/>
 
 <sub><i>« L'architecture, c'est l'art de retirer, plus que celui d'ajouter. »</i></sub>
 
