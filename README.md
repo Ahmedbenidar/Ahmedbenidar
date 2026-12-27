@@ -185,8 +185,12 @@ Projet de fin d'Ã©tudes â€” cycle complet (analyse, UML, dÃ©veloppement
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Ahmedbenidar&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="Stats"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmedbenidar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&card_width=320" alt="Top langages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ahmedbenidar&theme=tokyonight" width="95%" alt="RÃ©sumÃ© du profil"/>
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ahmedbenidar&theme=tokyonight" height="180em" alt="Langages par dÃ©pÃ´t"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ahmedbenidar&theme=tokyonight" height="180em" alt="Langages par commits"/>
 
 <br/>
 
