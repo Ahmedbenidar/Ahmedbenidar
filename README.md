@@ -1,38 +1,18 @@
 <div align="center">
-  <svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 854 200" preserveAspectRatio="none" style="display:block;max-width:100%;height:auto">
-    <style>.text{font-size:60px;font-weight:700;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji"} .desc{font-size:18px;font-weight:500;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji"}</style>
-    <defs>
-              <linearGradient id="linear" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%" stop-color="#0E171E"/><stop offset="40%" stop-color="#1B303B"/><stop offset="70%" stop-color="#2D4E42"/><stop offset="100%" stop-color="#497730"/>
-              </linearGradient>
-            </defs>
-    <path d="" fill="url(#linear)" opacity="0.4" >
-          <animate
-              attributeName="d"
-              dur="20s"
-              repeatCount="indefinite"
-              keyTimes="0;0.333;0.667;1"
-              calcmod="spline"
-              keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
-              begin="0s"
-              values="M0 0L 0 120Q 213.5 160 427 130T 854 155L 854 0 Z;M0 0L 0 145Q 213.5 160 427 140T 854 130L 854 0 Z;M0 0L 0 165Q 213.5 135 427 165T 854 130L 854 0 Z;M0 0L 0 120Q 213.5 160 427 130T 854 155L 854 0 Z">
-          </animate>
-        </path>
-<path d="" fill="url(#linear)" opacity="0.4" >
-          <animate
-            attributeName="d"
-            dur="20s"
-            repeatCount="indefinite"
-            keyTimes="0;0.333;0.667;1"
-            calcmod="spline"
-            keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
-            begin="-10s"
-            values="M0 0L 0 135Q 213.5 180 427 150T 854 160L 854 0 Z;M0 0L 0 150Q 213.5 120 427 120T 854 140L 854 0 Z;M0 0L 0 145Q 213.5 125 427 150T 854 165L 854 0 Z;M0 0L 0 135Q 213.5 180 427 150T 854 160L 854 0 Z">
-          </animate>
-        </path>
-    <text x="427" y="80" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="58" font-weight="700" fill="#ffffff">Ahmed Benidar</text>
-    <text x="427" y="126" text-anchor="middle" dominant-baseline="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#ffffff">Ingénierie logicielle · Microservices · Architecture distribuée</text>
-  </svg>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E171E,40:1B303B,70:2D4E42,100:497730&height=200&section=header&animation=none" width="100%" alt=""/>
+
+<p align="center">
+  <a href="https://github.com/Ahmedbenidar">
+    <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=52&duration=4000&pause=999999999&color=497730&center=true&vCenter=true&width=760&height=90&lines=Ahmed+Benidar" alt="Ahmed Benidar"/>
+  </a>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Ing%C3%A9nierie%20logicielle-2D4E42?style=for-the-badge&labelColor=0E171E&logo=codeigniter&logoColor=497730" alt="Ingenierie logicielle"/>
+  <img src="https://img.shields.io/badge/Microservices-2D4E42?style=for-the-badge&labelColor=1B303B&logo=spring&logoColor=497730" alt="Microservices"/>
+  <img src="https://img.shields.io/badge/Architecture%20distribu%C3%A9e-2D4E42?style=for-the-badge&labelColor=0E171E&logo=kubernetes&logoColor=497730" alt="Architecture distribuee"/>
+</p>
+
 </div>
 
 <a href="https://github.com/Ahmedbenidar">
