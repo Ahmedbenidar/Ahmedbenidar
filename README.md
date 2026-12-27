@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:6DB33F&height=200&section=header&text=Ahmed%20Benidar&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Ing%C3%A9nierie%20logicielle%20%C2%B7%20Microservices%20%C2%B7%20Architecture%20distribu%C3%A9e&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Ahmed Benidar"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E171E,40:1B303B,70:2D4E42,100:497730&height=200&section=header&text=Ahmed%20Benidar&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Ing%C3%A9nierie%20logicielle%20%C2%B7%20Microservices%20%C2%B7%20Architecture%20distribu%C3%A9e&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Ahmed Benidar"/>
 
 <a href="https://github.com/Ahmedbenidar">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=6DB33F&center=true&vCenter=true&width=650&lines=%F0%9F%92%BC+Architecture+Microservices+%26+Spring+Cloud;%F0%9F%94%97+APIs+REST%2C+GraphQL%2C+SOAP+%26+gRPC;%F0%9F%9A%80+Docker%2C+Kubernetes+%26+CI%2FCD+Jenkins;%F0%9F%A4%96+Syst%C3%A8mes+r%C3%A9silients+%26+observables;%F0%9F%A7%AA+IA+int%C3%A9gr%C3%A9e+%26+exp%C3%A9rience+multilingue" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=497730&center=true&vCenter=true&width=650&lines=%F0%9F%92%BC+Architecture+Microservices+%26+Spring+Cloud;%F0%9F%94%97+APIs+REST%2C+GraphQL%2C+SOAP+%26+gRPC;%F0%9F%9A%80+Docker%2C+Kubernetes+%26+CI%2FCD+Jenkins;%F0%9F%A4%96+Syst%C3%A8mes+r%C3%A9silients+%26+observables;%F0%9F%A7%AA+IA+int%C3%A9gr%C3%A9e+%26+exp%C3%A9rience+multilingue" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -15,13 +15,13 @@
 <br/>
 
 <a href="https://github.com/Ahmedbenidar?tab=repositories">
-  <img height="28" src="https://komarev.com/ghpvc/?username=Ahmedbenidar&style=for-the-badge&color=6DB33F&label=VUES+DU+PROFIL" alt="Profile views"/>
+  <img height="28" src="https://komarev.com/ghpvc/?username=Ahmedbenidar&style=for-the-badge&color=497730&label=VUES+DU+PROFIL" alt="Profile views"/>
 </a>
 <a href="https://github.com/Ahmedbenidar?tab=followers">
-  <img height="28" src="https://img.shields.io/github/followers/Ahmedbenidar?style=for-the-badge&color=2C5364&label=FOLLOWERS&logo=github" alt="Followers"/>
+  <img height="28" src="https://img.shields.io/github/followers/Ahmedbenidar?style=for-the-badge&color=2D4E42&label=FOLLOWERS&logo=github" alt="Followers"/>
 </a>
 <a href="https://github.com/Ahmedbenidar?tab=repositories">
-  <img height="28" src="https://img.shields.io/github/repos/Ahmedbenidar?style=for-the-badge&color=0F2027&label=REPOS" alt="Repos"/>
+  <img height="28" src="https://img.shields.io/github/repos/Ahmedbenidar?style=for-the-badge&color=1B303B&label=REPOS" alt="Repos"/>
 </a>
 
 </div>
@@ -198,7 +198,7 @@ Projet de fin d'études — cycle complet (analyse, UML, développement, tests, 
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ahmedbenidar&bg_color=1a1b27&color=6DB33F&line=2C5364&point=ffffff&area=true&hide_border=true" width="95%" alt="Activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ahmedbenidar&bg_color=0E171E&color=497730&line=2D4E42&point=497730&area=true&hide_border=true" width="95%" alt="Activity graph"/>
 
 </div>
 
@@ -239,7 +239,7 @@ Projet de fin d'études — cycle complet (analyse, UML, développement, tests, 
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6DB33F,50:2C5364,100:0F2027&height=120&section=footer&animation=fadeIn" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:497730,60:2D4E42,100:0E171E&height=120&section=footer&animation=fadeIn" width="100%" alt="footer"/>
 
 <sub><i>« L'architecture, c'est l'art de retirer, plus que celui d'ajouter. »</i></sub>
 
