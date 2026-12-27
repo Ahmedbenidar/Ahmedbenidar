@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E171E,40:1B303B,70:2D4E42,100:497730&height=200&section=header&text=Ahmed%20Benidar&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Ing%C3%A9nierie%20logicielle%20%C2%B7%20Microservices%20%C2%B7%20Architecture%20distribu%C3%A9e&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Ahmed Benidar"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E171E,40:1B303B,70:2D4E42,100:497730&height=200&section=header&text=Ahmed%20Benidar&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Ing%C3%A9nierie%20logicielle%20%C2%B7%20Microservices%20%C2%B7%20Architecture%20distribu%C3%A9e&descAlignY=60&descSize=18" width="100%" alt="Ahmed Benidar"/>
 
 <a href="https://github.com/Ahmedbenidar">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=497730&center=true&vCenter=true&width=650&lines=%F0%9F%92%BC+Architecture+Microservices+%26+Spring+Cloud;%F0%9F%94%97+APIs+REST%2C+GraphQL%2C+SOAP+%26+gRPC;%F0%9F%9A%80+Docker%2C+Kubernetes+%26+CI%2FCD+Jenkins;%F0%9F%A4%96+Syst%C3%A8mes+r%C3%A9silients+%26+observables;%F0%9F%A7%AA+IA+int%C3%A9gr%C3%A9e+%26+exp%C3%A9rience+multilingue" alt="Typing SVG" />
