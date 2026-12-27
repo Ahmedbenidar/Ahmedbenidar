@@ -28,40 +28,40 @@
 
 ---
 
-## ðŸ§­ Ã€ propos
+## 🧭 À propos
 
-> **Ã‰tudiant ingÃ©nieur en informatique**, spÃ©cialisÃ© en **architecture logicielle** et en **systÃ¨mes distribuÃ©s**.
-> Je conÃ§ois des applications web **complÃ¨tes**, robustes et scalables â€” de la modÃ©lisation UML au **dÃ©ploiement en production**.
+> **Étudiant ingénieur en informatique**, spécialisé en **architecture logicielle** et en **systèmes distribués**.
+> Je conçois des applications web **complètes**, robustes et scalables — de la modélisation UML au **déploiement en production**.
 
-Mon parcours GitHub est une **trace d'apprentissage continue** : plus de **70 projets** couvrant l'ensemble de la chaÃ®ne de vie d'une application moderne â€” de Jakarta EE / JSP-Servlet jusqu'Ã  **Spring Cloud**, **Kubernetes**, **RabbitMQ**, **gRPC** et l'**IA conversationnelle**.
+Mon parcours GitHub est une **trace d'apprentissage continue** : plus de **70 projets** couvrant l'ensemble de la chaîne de vie d'une application moderne — de Jakarta EE / JSP-Servlet jusqu'à **Spring Cloud**, **Kubernetes**, **RabbitMQ**, **gRPC** et l'**IA conversationnelle**.
 
 | | |
 |---|---|
-| ðŸŽ¯ **Objectif** | IngÃ©nieur logiciel / Architecte microservices |
-| ðŸ’¡ **Approche** | "Comprendre l'architecture avant d'Ã©crire le code" |
-| ðŸŒ± **En ce moment** | Assistant IA, CI/CD avancÃ©, cloud-native & observabilitÃ© |
-| ðŸ—£ï¸ **Langues** | FranÃ§ais Â· Arabe Â· Anglais |
-| ðŸ“ **BasÃ© au** | Maroc ðŸ‡²ðŸ‡¦ |
+| 🎯 **Objectif** | Ingénieur logiciel / Architecte microservices |
+| 💡 **Approche** | "Comprendre l'architecture avant d'écrire le code" |
+| 🌱 **En ce moment** | Assistant IA, CI/CD avancé, cloud-native & observabilité |
+| 🗣️ **Langues** | Français · Arabe · Anglais |
+| 📍 **Basé au** | Maroc 🇲🇦 |
 
 ---
 
-## ðŸ† Projets phares
+## 🏆 Projets phares
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### âœˆï¸ BEL Travel
-**Plateforme de rÃ©servation de circuits touristiques avec assistant IA**
+### ✈️ BEL Travel
+**Plateforme de réservation de circuits touristiques avec assistant IA**
 
-Projet de fin d'Ã©tudes â€” cycle complet (analyse, UML, dÃ©veloppement, tests, dÃ©ploiement).
+Projet de fin d'études — cycle complet (analyse, UML, développement, tests, déploiement).
 
 **Points forts**
-- ðŸ¤– Chatbot multilingue **FR / EN / AR (RTL)** â€” Groq Â· Llama 3.1
-- ðŸ’³ Paiement carte **Visa / Mastercard** avec anti-surrÃ©servation par crÃ©neau
-- ðŸŽ® Programme de fidÃ©litÃ© **gamifiÃ©** (points, niveaux, coupons)
-- ðŸ” **OAuth 2.0 / Google Identity** + BCrypt
-- ðŸ“Š Dashboard admin (stats, top destinations, budgets)
+- 🤖 Chatbot multilingue **FR / EN / AR (RTL)** — Groq · Llama 3.1
+- 💳 Paiement carte **Visa / Mastercard** avec anti-surréservation par créneau
+- 🎮 Programme de fidélité **gamifié** (points, niveaux, coupons)
+- 🔐 **OAuth 2.0 / Google Identity** + BCrypt
+- 📊 Dashboard admin (stats, top destinations, budgets)
 
 **Stack**
 ![React](https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -72,12 +72,12 @@ Projet de fin d'Ã©tudes â€” cycle complet (analyse, UML, dÃ©veloppement
 </td>
 <td width="50%" valign="top">
 
-### ðŸ‘ï¸ OEilDirect
+### 👁️ OEilDirect
 **Application full-stack avec backend Java & front-end moderne**
 
-- âš™ï¸ Architecture **backend / front** sÃ©parÃ©e
-- ðŸ” QualitÃ© de code suivie via **SonarQube**
-- ðŸ§± API REST structurÃ©e et documentÃ©e
+- ⚙️ Architecture **backend / front** séparée
+- 🔍 Qualité de code suivie via **SonarQube**
+- 🧱 API REST structurée et documentée
 
 **Stack**
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
@@ -86,14 +86,14 @@ Projet de fin d'Ã©tudes â€” cycle complet (analyse, UML, dÃ©veloppement
 
 <br/>
 
-### ðŸ—„ï¸ SÃ©rie Microservices (TP 1 â†’ 33)
-**Laboratoire complet de systÃ¨mes distribuÃ©s**
+### 🗄️ Série Microservices (TP 1 → 33)
+**Laboratoire complet de systèmes distribués**
 
-- Spring IOC â†’ Eureka / Gateway â†’ **Consul**
-- RestTemplate Â· WebClient Â· **OpenFeign**
-- **Resilience4j** Â· Actuator Â· Prometheus Â· Grafana
-- Docker Â· **Kubernetes** Â· **Jenkins** Â· SonarQube
-- **RabbitMQ** Â· **gRPC** Â· REST / GraphQL / SOAP
+- Spring IOC → Eureka / Gateway → **Consul**
+- RestTemplate · WebClient · **OpenFeign**
+- **Resilience4j** · Actuator · Prometheus · Grafana
+- Docker · **Kubernetes** · **Jenkins** · SonarQube
+- **RabbitMQ** · **gRPC** · REST / GraphQL / SOAP
 
 </td>
 </tr>
@@ -101,11 +101,11 @@ Projet de fin d'Ã©tudes â€” cycle complet (analyse, UML, dÃ©veloppement
 
 ---
 
-## ðŸ› ï¸ Stack technique
+## 🛠️ Stack technique
 
 <div align="center">
 
-### ðŸ‘¨â€ðŸ’» Langages
+### 👨‍💻 Langages
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -114,7 +114,7 @@ Projet de fin d'Ã©tudes â€” cycle complet (analyse, UML, dÃ©veloppement
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
-### â˜• Back-end & Frameworks
+### ☕ Back-end & Frameworks
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Spring Cloud](https://img.shields.io/badge/Spring_Cloud-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
@@ -123,14 +123,14 @@ Projet de fin d'Ã©tudes â€” cycle complet (analyse, UML, dÃ©veloppement
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
-### ðŸŽ¨ Front-end
+### 🎨 Front-end
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![Apollo](https://img.shields.io/badge/Apollo_GraphQL-311C87?style=for-the-badge&logo=apollographql&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white)
 
-### ðŸ”— APIs & Communication
+### 🔗 APIs & Communication
 ![REST](https://img.shields.io/badge/REST-005571?style=for-the-badge&logo=fastapi&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 ![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge&logo=google&logoColor=white)
@@ -138,12 +138,12 @@ Projet de fin d'Ã©tudes â€” cycle complet (analyse, UML, dÃ©veloppement
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
-### ðŸ—„ï¸ DonnÃ©es
+### 🗄️ Données
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![JPA](https://img.shields.io/badge/JPA_%2F_Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
 
-### âš™ï¸ DevOps & ObservabilitÃ©
+### ⚙️ DevOps & Observabilité
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
@@ -157,39 +157,39 @@ Projet de fin d'Ã©tudes â€” cycle complet (analyse, UML, dÃ©veloppement
 
 ---
 
-## ðŸ—ºï¸ Parcours technique
+## 🗺️ Parcours technique
 
 ```text
-2024 â”€â”€â–º 2025 â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â–º 2026
-   â”‚        â”‚                               â”‚
+2024 ──► 2025 ─────────────────────────► 2026
+   │        │                               │
  PHP /   Jakarta EE                    Spring Cloud
- Laravel  JSP Â· Servlet                  Eureka / Gateway / Consul
-   â”‚      Hibernate Â· DAO                 OpenFeign Â· WebClient
-   â”‚        â”‚                               â”‚
-   â”‚     Spring Boot                       â”‚
-   â”‚      Thymeleaf Â· REST                 â”‚
-   â”‚      Security Â· JWT Â· OAuth2          â”‚
-   â”‚      Swagger Â· JPA                    â”‚
-   â”‚        â”‚                               â”‚
-   â”‚     APIs avancÃ©es                      â–¼
-   â”‚      GraphQL Â· SOAP Â· gRPC          Cloud-native
-   â”‚                                    Docker Â· Kubernetes
-   â”‚                                    Jenkins CI/CD Â· SonarQube
-   â”‚                                    Resilience4j Â· RabbitMQ
-   â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â–º IA conversationnelle (BEL Travel ðŸ¤–)
+ Laravel  JSP · Servlet                  Eureka / Gateway / Consul
+   │      Hibernate · DAO                 OpenFeign · WebClient
+   │        │                               │
+   │     Spring Boot                       │
+   │      Thymeleaf · REST                 │
+   │      Security · JWT · OAuth2          │
+   │      Swagger · JPA                    │
+   │        │                               │
+   │     APIs avancées                      ▼
+   │      GraphQL · SOAP · gRPC          Cloud-native
+   │                                    Docker · Kubernetes
+   │                                    Jenkins CI/CD · SonarQube
+   │                                    Resilience4j · RabbitMQ
+   └──────────────────────────────────► IA conversationnelle (BEL Travel 🤖)
 ```
 
 ---
 
-## ðŸ“Š ActivitÃ© GitHub
+## 📊 Activité GitHub
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ahmedbenidar&theme=tokyonight" width="95%" alt="RÃ©sumÃ© du profil"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ahmedbenidar&theme=tokyonight" width="95%" alt="Résumé du profil"/>
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ahmedbenidar&theme=tokyonight" height="180em" alt="Langages par dÃ©pÃ´t"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ahmedbenidar&theme=tokyonight" height="180em" alt="Langages par dépôt"/>
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ahmedbenidar&theme=tokyonight" height="180em" alt="Langages par commits"/>
 
 <br/>
@@ -204,7 +204,7 @@ Projet de fin d'Ã©tudes â€” cycle complet (analyse, UML, dÃ©veloppement
 
 ---
 
-## ðŸ Contributions animÃ©es
+## 🐍 Contributions animées
 
 <div align="center">
 
@@ -218,7 +218,7 @@ Projet de fin d'Ã©tudes â€” cycle complet (analyse, UML, dÃ©veloppement
 
 ---
 
-## ðŸ“¬ Me contacter
+## 📬 Me contacter
 
 <div align="center">
 
@@ -231,7 +231,7 @@ Projet de fin d'Ã©tudes â€” cycle complet (analyse, UML, dÃ©veloppement
 
 <br/><br/>
 
-> ðŸ’¬ **Collaboration, stage ou alternance ?** Discutons microservices, architecture ou IA â€” je suis toujours partant pour un challenge technique.
+> 💬 **Collaboration, stage ou alternance ?** Discutons microservices, architecture ou IA — je suis toujours partant pour un challenge technique.
 
 </div>
 
@@ -241,6 +241,6 @@ Projet de fin d'Ã©tudes â€” cycle complet (analyse, UML, dÃ©veloppement
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6DB33F,50:2C5364,100:0F2027&height=120&section=footer&animation=fadeIn" width="100%" alt="footer"/>
 
-<sub><i>Â« L'architecture, c'est l'art de retirer, plus que celui d'ajouter. Â»</i></sub>
+<sub><i>« L'architecture, c'est l'art de retirer, plus que celui d'ajouter. »</i></sub>
 
 </div>
