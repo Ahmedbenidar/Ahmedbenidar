@@ -33,9 +33,7 @@
 <a href="https://github.com/Ahmedbenidar?tab=followers">
   <img height="28" src="https://img.shields.io/github/followers/Ahmedbenidar?style=for-the-badge&color=2D4E42&label=FOLLOWERS&logo=github" alt="Followers"/>
 </a>
-<a href="https://github.com/Ahmedbenidar?tab=repositories">
-  <img height="28" src="https://img.shields.io/github/repos/Ahmedbenidar?style=for-the-badge&color=1B303B&label=REPOS" alt="Repos"/>
-</a>
+
 
 </div>
 
